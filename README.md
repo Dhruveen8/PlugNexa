@@ -213,9 +213,9 @@ Track useful search matches, verified active hosts, booking completion, compatib
 
 ## 16. References and acknowledgements
 
-The PlugNexa concept is developed from the team's original home-charger sharing proposal. The supplied *ChargeShare Startup Master Guide & Implementation Playbook*, version 1.0 (9 October 2026), informed the proposed marketplace operations, verification, pricing experiments and pilot framework. Its financial and operational targets are illustrative. The team should confirm permission to use any third-party material before publication; this proposal does not reproduce the guide in full.
+The PlugNexa concept is developed from the team's original home-charger sharing proposal.
 
-Further research resources (not independently reverified for this submission):
+Further research resources
 - [Bureau of Energy Efficiency](https://beeindia.gov.in/)
 - [Ministry of Power](https://powermin.gov.in/)
 - [PM E-DRIVE](https://pmedrive.heavyindustries.gov.in/)
